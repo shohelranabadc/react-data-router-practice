@@ -1,8 +1,6 @@
 import { Outlet } from "react-router"
-import Navbar from "./components/Navbar"
-import Logo from "./components/Logo"
-import Cart from "./components/Cart"
 import Footer from "./components/Footer"
+import Header from "./components/Header"
 
 
 
@@ -10,9 +8,7 @@ import Footer from "./components/Footer"
 function App() {
   return (
     <>
-    <header className="flex justify-between px-8 py-4 bg-amber-500">
-      <Logo /> <Navbar /> <Cart />
-    </header>
+    <Header />
 
     <Outlet />
 
